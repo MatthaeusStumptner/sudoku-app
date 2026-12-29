@@ -1,5 +1,5 @@
-const revision="8337a1d65ea5a46f143825358b14d6529c51e15323a12cccc36e040c3da79d95", files={"apple-touch-icon.png":"8dce04f7b57da60e5b4f35756ab20e280d1bf57d51664f6f1362ee4acde6bab2","icon-192.png":"0517bf86aba20e9df1087e255f2520e494c6fb902dfc2a756d82984010461bcd","icon-512.png":"cf984f2f03f64991be26edf646140d6b4fb826df248606487d128e87753ac58c","icon-maskable-512.png":"7ebc2d8a68172bdb8dd5ae45326290a165f7fbe63f7c9b9813d39ed4f3382ebd","index.html":"d288521f7b75cba58c7972b1d1d26f5c7644c47601d7f78994ac2dd557767f48","manifest.webmanifest":"1fb28d2ac694947991aa4a1cc442582f3bbf2aeeef251b4b23e8bb8395e361b5"};
-const versionName="1.5.6";
+const revision="8bae08078759e7a873a04480216d8cdd3363cde74e8e237dc79d7ae13635538c", files={"apple-touch-icon.png":"60e080aaa1ce9094175d633a006caa052f92edd45be629729a6661004bedd92f","icon-192.png":"2b24482074aab8478e44ff3a8af052d724613717181f3fab7873e88397cb7464","icon-512.png":"3eb46dc21921cbb9ae145d97dc2fe919aff183443e3f97ee3a4c2ff9f45657cc","icon-maskable-512.png":"c389975e6f8e92cfe493aafd20aa9d3b507c6d30416217a471bb79ddc44c18c5","index.html":"b0f5cec3df1eadefc93317c6c91000cfef82f0042df1bcee932bc92cf3db8f60","manifest.webmanifest":"cfec6b0f0376bef7846aa5c9f2ea14cb6a537babcc6bfdffbb0e6e1c8f1461d4"};
+const versionName="1.5.7";
 // Build prepends revision and SHA-256 values for the static release.
 const scope = self.registration.scope
 const prefix = 'sudoku:'+new URL(scope).pathname+':'
